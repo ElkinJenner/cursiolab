@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import url('player.css');
 
 :root {
   --bg-dark: #08080a;
@@ -116,7 +117,6 @@ body:not(.dark-mode) .sidebar {
 .logo-img {
   height: 32px;
   object-fit: contain;
-  filter: var(--img-inverter);
 }
 
 .nav-menu {
@@ -684,12 +684,10 @@ body:not(.dark-mode) .topbar {
   overflow: hidden;
   display: flex;
   align-items: center;
-  border: 1px solid var(--border-color);
 }
 
 video {
   width: 100%;
-  max-height: 510px;
   outline: none;
 }
 
@@ -793,4 +791,61 @@ video {
     flex: none;
     max-height: 400px;
   }
+}
+@media (max-width: 360px) {
+  .container_curso {
+    flex-direction: column;
+    gap: 16px;
+    background: transparent;
+    border: none;
+  }
+  .search-bar{
+        width: 150px;
+  }
+  .btn-filter{
+    padding: 8px 8px;
+  }
+  .course-badge{
+    width: 30px;
+    height: 30px;
+  }
+  .course-breadcrumb{
+    width: 140px;
+    display: initial;
+    overflow: hidden;
+  }
+  .course-title-section h1{
+    font-size: 1rem;
+  }
+  .video-title{
+    font-size: .8rem;
+  }
+  .playlist li{
+    font-size: .75rem;
+    padding: 6px;
+  }
+  .playlist-header h3{
+    font-size: .82rem;
+  }
+  .lesson-count{
+    font-size: .7rem;
+  }
+  .username, .user-email{
+    font-size: .7rem;
+  }
+  #minimizeBtn{
+    display: none;
+  }
+  .time-display{
+    font-size: .7rem;
+  }
+  .speed-option{
+    font-size: .7rem;
+  }
+  .speed-popup.show{
+    position: fixed;
+    bottom: 62%;
+    transform: translateX(50%);
+  }
+
 }

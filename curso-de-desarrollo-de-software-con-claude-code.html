@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Desarrollo de software con Claude Code - CursioLab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png">
+</head>
+<body class="dark-mode">
+
+    <!-- Sidebar Lateral -->
+    <aside class="sidebar">
+        <div class="brand">
+            <img class="logo-img" src="logo.png" alt="CursioLab Logo">
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item">
+                <img src="assets/icons/arrow_icon.png" alt="Volver a Inicio" class="icon-png">
+                <span>Volver a Inicio</span>
+            </a>
+            <a href="#" class="nav-item active">
+                <img src="assets/icons/classes_icon.png" alt="Clases" class="icon-png">
+                <span>Ver Clases</span>
+            </a>
+            <a href="#" class="nav-item">
+                <img src="assets/icons/resources_icon.png" alt="Recursos" class="icon-png">
+                <span>Recursos</span>
+            </a>
+            <a href="#" class="nav-item">
+                <img src="assets/icons/foro_icon.png" alt="Foro" class="icon-png">
+                <span>Foro</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Contenido del Reproductor -->
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="course-breadcrumb">
+                <a href="index.html">Cursos</a> / <span>Curso de Desarrollo de software con Claude Code</span>
+            </div>
+
+            <div class="user-profile">
+                <button id="themeToggle" class="theme-toggle" title="Cambiar tema">
+                    <img id="themeIcon" src="assets/icons/lightmode_icon.png" class="icon-png" alt="Modo Claro/Oscuro">
+                </button>
+                <div class="profile-info">
+                    <img src="assets/user.jpg" alt="User Avatar" class="avatar">
+                    <div class="user-details">
+                        <span class="username">Jhon Doe</span>
+                        <span class="user-email">@jhonDoe</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-body player-body">
+            <div class="course-title-section">
+                <img class="course-badge" src="https://rails-image-codigofacilito.s3.us-west-1.amazonaws.com/gw9k8z302ircmu49s2ntcgw7n3md?response-content-disposition=inline%3B%20filename%3D%22claude.png%22%3B%20filename%2A%3DUTF-8%27%27claude.png&response-content-type=image%2Fpng&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIASPOVTMS7QNTUOOHB%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T213201Z&X-Amz-Expires=432000&X-Amz-SignedHeaders=host&X-Amz-Signature=a25a57dac28f1766e61e15462eba5d6af65de42f8e7a2a75cbf318b79216c4e1" alt="Badge">
+                <div>
+                    <h1>Curso de Desarrollo de software con Claude Code</h1>
+                    <p class="video-title">1. Bienvenida al Curso</p>
+                </div>
+            </div>
+
+            <div class="container_curso">
+                <!-- Zona del reproductor de video -->
+                <div class="video-player">
+                    <video id="videoPlayer" controls autoplay controlsList="nodownload" poster="https://codigofacilito.com/system/courses/thumbnails/000/002/161/original/Thumbnail_Curso_Profesional_de_Claude_Code_2026.jpg?1781561432">
+                        <source src="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/1b6f98e2-c763-4e6c-8c79-b2bbd742222b/1_%20Bienvenida%20al%20Curso%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude_EGPFGI.mp4" type="video/mp4">
+                        Tu navegador no soporta el formato de video.
+                    </video>
+                </div>
+
+                <!-- Playlist de clases -->
+                <div class="playlist">
+                    <div class="playlist-header">
+                        <h3>Contenido del Curso</h3>
+                        <span class="lesson-count">28 clases</span>
+                    </div>
+                    <ul id="videoList">
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/1b6f98e2-c763-4e6c-8c79-b2bbd742222b/1_%20Bienvenida%20al%20Curso%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude_EGPFGI.mp4" class="active">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>1. Bienvenida al Curso</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/7ed3c440-94d3-4998-a344-75bef303a86f/2_%20Instalaci%C3%B3n%20de%20Claude%20Code%20-%20Curso%20de%20Desarrollo%20de%20software%20con_DYJADB.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>2. Instalación de Claude Code</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/2fdac9c1-810b-4a8c-89e3-467aa70ea72f/3_%20Claude%20Code%20y%20el%20Ecosistema%20AI%20de%20Anthropic%20-%20Curso%20de%20Desarroll_IVCYPK.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>3. Claude Code y el Ecosistema AI de Anthropic</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/bc7ac9cc-84a4-4baf-a964-82dc853c5fbf/4_%20Conceptos%20y%20Arquitectura%20de%20Claude%20Code%20-%20Curso%20de%20Desarrollo%20de_RWWDJT.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>4. Conceptos y Arquitectura de Claude Code</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/9e7b7796-6f28-42a4-992e-0cb9ebe9c510/5_%20Proyecto%20Albumcito%20Facilito%20-%20Curso%20de%20Desarrollo%20de%20software%20co_NJYSQG.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>5. Proyecto Albumcito Facilito</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/892aeab3-62b7-4b37-af59-305e854c1bb0/6_%20Funcionamiento%20de%20una%20Sesi%C3%B3n%20de%20Trabajo%20-%20Curso%20de%20Desarrollo%20de_TORALJ.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>6. Funcionamiento de una Sesión de Trabajo</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/883b3fb3-5bcb-427a-b096-1601f7c4c902/7_%20Creando%20un%20Proyecto%20Entendiendo%20el%20Contexto%20y%20la%20Memoria%20-%20Curso_IIWSZY.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>7. Creando un Proyecto Entendiendo el Contexto y la Memoria</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/5da25f9b-cffc-40ca-906f-e7cde4150e9a/8_%20Setup%20de%20Proyecto%20el%20Contexto%20y%20Herramientas%20de%20Desarrollo%20-%20Cur_NMWNGE.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>8. Setup de Proyecto el Contexto y Herramientas de Desarrollo</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/20a62fc5-77da-4cac-a23e-f898f1998fa4/9_%20Scope%20en%20Herramientas%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Clau_DOJYUN.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>9. Scope en Herramientas</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/aa5dca9f-71a0-49df-a609-f9ee0836ff7b/10_%20Skills%20y%20MCPs%20para%20el%20Proyecto%20-%20Curso%20de%20Desarrollo%20de%20software_JVVTYZ.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>10. Skills y MCPs para el Proyecto</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/22edaca3-403f-4090-8cdf-3a75d145ccb9/11_%20Actualizando%20el%20Contexto%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20C_MOZXWV.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>11. Actualizando el Contexto</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/53faad46-e7e5-463c-98f0-e4271ed1dc70/12_%20Trabajando%20usando%20el%20Plan%20Mode%20-%20Curso%20de%20Desarrollo%20de%20software_ZQGORC.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>12. Trabajando usando el Plan Mode</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/3fe002c2-fcf1-4946-80ff-25d701c2359e/13_%20PlanMode%20vs%20Spec-Driven%20Development%20-%20Curso%20de%20Desarrollo%20de%20sof_QATJFE.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>13. PlanMode vs Spec-Driven Development</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/777588d2-897e-4d1e-a779-86b6f558fe9a/14_%20Creando%20una%20Feature%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude_GWNBEC.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>14. Creando una Feature</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/e5f4601d-6206-4c5f-a16e-0c55b82fecd5/15_%20Usando%20Frameworks%20para%20Spec-Driven%20Development%20-%20Curso%20de%20Desarr_UWVTBU.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>15. Usando Frameworks para Spec-Driven Development</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/a4357002-5803-4d4c-9053-1801d31665db/16_%20Trabajo%20Paralelo%20con%20Worktrees%20-%20Curso%20de%20Desarrollo%20de%20software_NAVPVT.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>16. Trabajo Paralelo con Worktrees</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/6f8689a6-9ef2-434d-8a45-2271280ce67e/17_%20Comando%20Plugin%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude%20Code_MNVQUU.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>17. Comando Plugin</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/ab4a7743-d676-42f4-bf04-77d0000a8c2a/18_%20Skill%20vs%20Comandos%20vs%20MCP%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20C_DMMKYR.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>18. Skill vs Comandos vs MCP</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/b619191a-73f4-4672-a736-be33c040da64/19_%20Subagentes%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude%20Code_WIZOYO.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>19. Subagentes</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/e42e32c9-07b0-494b-a8a0-14c1aaaf888d/20_%20SubAgente%20Frontend%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude_EBTQZB.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>20. SubAgente Frontend</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/30a8fa46-565f-460b-9b0a-9985b6c9b899/21_%20SubAgente%20Backend%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude%20C_ILOJYL.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>21. SubAgente Backend</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/0122d725-69ed-47c2-8da5-e5f5fce9dcdc/22_%20Estructura%20de%20un%20Plugin%20y%20un%20Marketplace%20-%20Curso%20de%20Desarrollo%20d_RXBJJC.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>22. Estructura de un Plugin y un Marketplace</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/de2521a4-9d1f-45e1-991d-f00e0b7f6d3a/23_%20Distribuci%C3%B3n%20de%20Herramientas%20Usando%20un%20Marketplace%20-%20Curso%20de%20De_ZXQZCG.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>23. Distribución de Herramientas Usando un Marketplace</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/64429ea4-01c9-49c4-bfe8-c513f69c448d/24_%20Actualizaci%C3%B3n%20de%20Versiones%20Usando%20Changesets%20-%20Curso%20de%20Desarrol_KYHYXR.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>24. Actualización de Versiones Usando Changesets</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/deb3f5e6-94b7-4859-8755-834262cef64a/25_%20Actualizando%20el%20Proyecto%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20C_PKHUGK.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>25. Actualizando el Proyecto</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/efae4e67-185f-4e23-87cd-b4637cb8b16c/26_%20Hooks%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude%20Code_LIKEJL.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>26. Hooks</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/de39a532-91d9-42fb-b7fe-3d00a3330d09/27_%20Variables%20de%20Entorno%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claud_CQPJCL.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>27. Variables de Entorno</span>
+                        </li>
+                        <li data-video="https://utp-prd-upload-file-storage.s3.amazonaws.com/pao/content/1463ab77-aa52-4776-94f3-c2eda606ddc0/28_%20Recapitulaci%C3%B3n%20-%20Curso%20de%20Desarrollo%20de%20software%20con%20Claude%20Code_CMYLVI.mp4">
+                            <img src="assets/icons/classes_icon.png" alt="Clase" class="icon-png icon-png-small play-icon">
+                            <span>28. Recapitulación</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
